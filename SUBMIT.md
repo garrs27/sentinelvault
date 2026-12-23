@@ -23,6 +23,6 @@ DID and agent-paid check becomes measurable traction. Local harness metrics
 are reported separately from live T3N credits — no inflated numbers.
 
 **Repo:** https://github.com/garrs27/sentinelvault
-**Demo video:** <upload video URL here — script in VIDEO-SCRIPT.md, <2 min>
+**Demo video:** https://github.com/garrs27/sentinelvault/releases/download/v0.1-demo/sentinelvault-demo.mp4
 **Track/category:** Terminal 3 Build+Scale Agent Micro Grant
 **Socials for visibility (20%):** post tagging @terminal3io + join Developer TG @terminal3developer

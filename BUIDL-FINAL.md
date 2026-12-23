@@ -36,7 +36,8 @@ are reported separately from live T3N credits — no inflated numbers.
 https://github.com/garrs27/sentinelvault
 
 **Demo video:**
-<PASTE VIDEO URL — file: sentinelvault-demo.mp4 di folder deliverable; upload YouTube/Loom lalu tempel URL di sini + form>
+https://github.com/garrs27/sentinelvault/releases/download/v0.1-demo/sentinelvault-demo.mp4
+(release page: https://github.com/garrs27/sentinelvault/releases/tag/v0.1-demo — bila form mewajibkan YouTube/Loom, upload file yang sama lalu ganti URL ini)
 
 **Track/category:**
 Terminal 3 Build+Scale Agent Micro Grant
