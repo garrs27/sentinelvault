@@ -1,5 +1,7 @@
 # SentinelVault — a trusted agent that verifies without seeing
 
+![Python](https://img.shields.io/badge/python-stdlib--only-blue) ![Tests](https://img.shields.io/badge/tests-6%20passing-brightgreen) ![Egress](https://img.shields.io/badge/egress-zero-red) ![Status](https://img.shields.io/badge/status-local%20harness%20%2B%20live--ready-orange)
+
 **Terminal 3 Build+Scale Agent Micro Grant submission**
 (DoraHacks: https://dorahacks.io/hackathon/t3-build-scale-grant/detail)
 
