@@ -1,0 +1,31 @@
+=== SentinelVault: a trusted agent that verifies without seeing ===
+owner DID : did:t3n:local:93d7f79a3e9ba874044e0f57b7d0c14f
+agent DID : did:t3n:local:25715aa7126f78f2b9543ad58fe466b9  (its own identity, separate from owner)
+
+[1] Owner sealed invoice-2026-12 (tax_id, bank_account, amount, client)
+[2] Check BEFORE delegation -> DENIED: Forbidden (function_not_delegated): did:t3n:local:25715aa7126f78f2b9543ad58fe466b9 not permitted to act on behalf of did:t3n:local:93d7f79a3e9ba874044e0f57b7d0c14f for check
+
+[3] Owner delegated: {"grantee": "did:t3n:local:25715aa7126f78f2b9543ad58fe466b9", "contract_id": "sentinelvault:vault-check", "function": "check", "scopes": [{"path": "docs/invoice-2026-12/*", "access": ["read"]}], "allowed_hosts": [], "window": {"valid_from_secs": 1797997730, "valid_until_secs": 1800589730}}
+[4] Agent check -> {"doc_id": "invoice-2026-12", "complete": true, "missing": [], "expired": false, "matches": {"amount_idr": true}, "values_exposed": false}
+    Wrong amount guess -> matches={'amount_idr': False} (value still hidden)
+[5] Egress attempt -> DENIED: host/http.egress_denied
+[6] Out-of-scope doc -> DENIED: scope_not_granted: docs/passport/fields
+[7] After revoke -> DENIED: Forbidden (function_not_delegated): did:t3n:local:25715aa7126f78f2b9543ad58fe466b9 not permitted to act on behalf of did:t3n:local:93d7f79a3e9ba874044e0f57b7d0c14f for check
+
+[8] Audit chain valid: True (10 entries, no private values logged)
+[9] Metrics: {
+  "local_harness": {
+    "checks": 2,
+    "unique_owner_dids": 1,
+    "audit_entries": 10,
+    "audit_chain_valid": true
+  },
+  "live_t3n": {
+    "provisioned": false,
+    "credits_consumed": null,
+    "unique_dids": null,
+    "note": "Requires T3 developer key; see t3-live.mjs"
+  }
+}
+
+Demo OK — predicates answered, zero values exposed.

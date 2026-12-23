@@ -1,0 +1,7 @@
+PASS test_delegated_check_returns_predicates_only
+PASS test_egress_denied_and_scope_denied
+PASS test_no_delegation_no_access
+PASS test_revoke_and_expiry
+PASS test_vault_export_has_no_plaintext_and_audit_chain
+PASS test_write_grant_refused_fail_closed
+6 tests passed
